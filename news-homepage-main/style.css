@@ -1,0 +1,217 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+#container {
+    width: 100%;
+    min-height: 100vh;
+    background-color:white;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+}
+#container > main {
+    width: 80%;
+    min-height: 50vh;
+}
+#container header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0px;
+}
+header a{
+    text-decoration:none;
+    margin-left: 30px;
+    color: hsl(236, 13%, 42%);
+    font-size: 14px;
+    font-family: "Inter", sans-serif;
+
+}
+header a:hover{
+    color:hsl(5, 85%, 63%);
+}
+#container > main section{
+    display: flex;
+    gap: 20%;
+}
+#container > main >section > aside{
+    width: 70%;
+    min-height: 30vh;
+    display: flex;
+    flex-direction: column;
+}
+
+#container > main > section > aside >nav {
+    display: flex;
+    justify-content: space-betwen;
+    margin-top: 12px;
+    gap: 70px;
+}
+#container > main > section > aside >nav h1{
+    font-weight: 800;
+    font-family: "inter", sans-serif;
+    font-size: 40px;
+    line-height: 40px;
+}
+#container > main > section > aside >nav div p{
+    font-family: "inter", sans-serif;
+    font-size: 14px;
+    line-height:23px;
+    color: hsl(236, 13%, 42%);
+    margin-bottom: 20px;
+
+}
+#container > main > section > aside >nav div button{
+    padding: 10px 20px;
+    font-family: "inter", sans-serif;
+    background-color: hsl(5, 85%, 63%);
+    color: black;
+    border: none;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight:700;
+}
+#container > main > section > aside >nav div button:hover{
+    background-color: hsl(240, 100%,5%);
+    color: white;
+    cursor: pointer;
+}
+#container > main > section > div {
+    width: 30%;
+    background-color: hsl(240, 100%,5%);
+    padding: 10px 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+}
+#container > main > section > div span{
+    display: inline-block;
+    color: hsl(35, 77%, 62%);
+    font-size: 30px;
+    font-family: "inter", sans-serif;
+    font-weight: 700;
+    width: 90%
+}
+#container > main > section > div > nav{
+    width: 90%;
+    margin-top: 20px;
+}
+#container > main > section > div > nav h2{
+    color: white;
+    font-family:"inter", sans-serif;
+    font-size: 18px
+}
+#container > main > section > div > nav h2:hover{
+    cursor: pointer;
+    color: hsl(35, 77%, 62%);
+}
+#container > main > section > div > nav p{
+    color: hsl(233, 8%, 79%);
+    margin-top: 10px;
+    font-family:"inter", sans-serif;
+    line-height:  23px;
+    font-size: 14px;
+    padding-bottom: 25px;
+}
+.border{
+    border-bottom: 2px solid  hsl(236, 13%, 42%);
+
+}
+.pare{
+    padding-bottom: 0px;
+}
+footer{
+    width: 100%;
+    min-height: 10vh;
+    margin-top: 50px;
+    display: flex;
+    gap: 20px;
+}
+footer > div{
+    flex: 1;
+    display: flex;
+    gap: 15px;
+}
+footer > div > img{
+    width: 100px;
+}
+footer span{
+    color: hsl(5, 85%, 63%);
+    font-size: 20px;
+    font-family: "inter", sans-serif;
+    font-family: 800;
+}
+footer h4{
+    color: hsl(240, 100%,5%);
+    font-family: "inter", sans-serif;
+    margin: 8px 0px;
+}
+footer h4:hover{
+    color:hsl(5, 85%, 63%);
+    cursor: pointer;
+}
+footer p{
+    font-family: "inter", sans-serif;
+    color: hsl(236, 13%, 42%);
+    font-size: 14px;
+}
+#menu{
+    display: none;
+}
+@media screen and (max-width: 850px){
+    #container > main{
+        width: 95%;
+    }
+    #container > main header nav{
+        display: none;
+    }
+    #menu{
+        display: inline-block
+    }
+    #container > main section{
+        flex-direction:column;
+    }
+    #container > main section aside{
+        width: 100%;
+    }
+    #container > main section aside > nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+    #container > main section aside > nav h1 {
+        width: 80%;
+    }
+    #container > main section aside > nav div p {
+        width: 90%;
+    }
+    #container > main section > div {
+        width: 100%;
+    }
+    footer{
+        flex-direction: column;
+    }
+
+        
+
+}
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
